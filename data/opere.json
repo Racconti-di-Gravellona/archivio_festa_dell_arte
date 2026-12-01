@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "avvertenza": "Le immagini del Comune non sono copiate: sono caricate direttamente dal sito del Comune di Gravellona Lomellina. Copyright delle fotografie: Comune di Gravellona Lomellina e autori delle singole immagini; le opere raffigurate restano dei loro autori. Una foto dei murales viene da mural.ch e alcune immagini da GravellonArtistica, con il credito indicato sotto. Le due foto in coda ai murales sono invece dell'archivio, con il credito indicato sotto ciascuna.",
  "gallerie": [
   {
@@ -29,8 +29,8 @@
      "nota": "Fonte informazioni: GiannellaChannel."
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte12-wayback-1995.jpg",
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
@@ -38,8 +38,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte12.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte13-wayback-1995.jpg",
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
@@ -47,8 +47,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte13.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte14-wayback-1995.jpg",
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
@@ -105,8 +105,14 @@
      "img": "https://www.comune.gravellonalomellina.pv.it/it-it/immagine/img-26650--26-1224-0-0-7279e12b4ff926f59f8ea923e1bcdcde"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Il Drago Burocratico",
+     "didascalia": "Il Drago Burocratico - ceramica di Giorgio Crippa",
+     "file": "opere/drago-burocratico-ceramica-giorgio-crippa.png",
+     "anno": 1995
+    },
+    {
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte06-wayback-1995.jpg",
      "anno": 1995,
      "annoDubbio": true,
@@ -115,8 +121,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte06.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte09-wayback-1995.jpg",
      "anno": 1995,
      "annoDubbio": true,
@@ -125,8 +131,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte09.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte10-wayback-1995.jpg",
      "anno": 1995,
      "annoDubbio": true,
@@ -144,8 +150,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte16.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte17-wayback-1995.jpg",
      "anno": 1995,
      "annoDubbio": true,
@@ -154,8 +160,8 @@
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte17.html"
     },
     {
-     "titolo": "Murales, titolo e autore ignoto",
-     "didascalia": "Murales, titolo e autore ignoto",
+     "titolo": "Murale, titolo e autore ignoto",
+     "didascalia": "Murale, titolo e autore ignoto",
      "file": "opere/murales-arte19-wayback-1995.jpg",
      "anno": 1995,
      "annoDubbio": true,
@@ -300,9 +306,18 @@
      "credito": "Elaborazione con Gemini, 2026",
      "nota": "Interpretazione generata con Gemini a partire dall'immagine del 1996: non documenta l'opera originale."
     },
-    {
-     "titolo": "Frazione Barbavara",
-     "didascalia": "I Murales di Gravellona Lomellina - Frazione Barbavara - Scomparso",
+     {
+      "titolo": "Bambino con Cappello",
+      "didascalia": "Murale di Ale Puro, 2017",
+      "file": "opere/murale-bambino-con-cappello-ale-puro-2017.png",
+      "anno": 2017,
+      "fonte": "Pagina Facebook di Osteria la Romana",
+      "credito": "Immagine dalla pagina Facebook Osteria la Romana",
+      "nota": "Segnalazione: pagina Facebook Osteria la Romana."
+     },
+     {
+      "titolo": "Frazione Barbavara",
+      "didascalia": "I Murales di Gravellona Lomellina - Frazione Barbavara - Scomparso",
      "img": "https://www.comune.gravellonalomellina.pv.it/it-it/immagine/img-7248--26-1224-0-0-23fbd9e472601e78d57a758bdf9f1999"
     },
     {
@@ -326,8 +341,8 @@
      "img": "https://www.comune.gravellonalomellina.pv.it/it-it/immagine/img-26651--26-1224-0-0-be46123ef011dfd4c911bb36dcbcf878"
     },
     {
-     "titolo": "Murales in Corso Insurrezione",
-     "didascalia": "Murales opera di quattro autori di Novara - dal sito Gravellonartistica",
+     "titolo": "Murale in Corso Insurrezione",
+     "didascalia": "Murale opera di quattro autori di Novara - dal sito Gravellonartistica",
      "img": "https://static.wixstatic.com/media/e8d208_6960bfafb70a4bdea87474134d298f51~mv2.jpg"
     },
     {
