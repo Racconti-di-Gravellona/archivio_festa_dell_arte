@@ -3,8 +3,9 @@
  * Genera varianti responsive WebP per l'archivio:
  *  - medium/<basename>.webp  → max 1200px lato lungo (gallerie)
  *  - thumb/<basename>.webp   → max 600px lato lungo (caroselli)
+ *  - card/<basename>.webp    → max 800px lato lungo (card delle opere)
  *
- * Due modalità:
+ * Tre modalità:
  *   node scripts/build-responsive.mjs
  *       modalità JSON (restyle): legge data/edizioni.json, aggiunge `medium`
  *       a ogni file immagine e rigenera i thumb delle edizioni.
@@ -12,6 +13,10 @@
  *   node scripts/build-responsive.mjs --html <path/index.html>
  *       modalità HTML (sito di produzione): sostituisce le immagini della
  *       galleria con medium/... e rigenera i thumb del carosello.
+ *
+ *   node scripts/build-responsive.mjs --opere
+ *       legge data/opere.json, genera le card WebP delle immagini locali
+ *       e aggiunge il campo `card`; il link delle card resta sull'originale.
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -19,8 +24,10 @@ import path from 'node:path';
 
 const MEDIUM_MAX = 1200;
 const THUMB_MAX = 600;
+const CARD_MAX = 800;
 const Q_MEDIUM = 80;
 const Q_THUMB = 78;
+const Q_CARD = 80;
 
 const isImage = (u) => /\.(jpe?g|png|webp)$/i.test(u);
 const base = (u) => path.basename(u).replace(/\.[^.]+$/, '');
@@ -48,9 +55,31 @@ function encodeWebp(src, dst, max, q) {
   return [nw, nh];
 }
 
-const htmlMode = process.argv[2] === '--html';
+const mode = process.argv[2];
 
-if (!htmlMode) {
+if (mode === '--opere') {
+  const file = 'data/opere.json';
+  const data = JSON.parse(readFileSync(file, 'utf8'));
+  const done = new Map();
+  let cards = 0;
+
+  for (const g of data.gallerie) {
+    for (const o of g.opere) {
+      if (!o.file || !isImage(o.file)) continue;
+      let dst = done.get(o.file);
+      if (!dst) {
+        dst = `card/${base(o.file)}.webp`;
+        encodeWebp(o.file, dst, CARD_MAX, Q_CARD);
+        done.set(o.file, dst);
+        cards++;
+      }
+      o.card = dst;
+    }
+  }
+
+  writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
+  console.log(`OK opere: ${cards} card generate`);
+} else if (mode !== '--html') {
   // ---------- modalità JSON (restyle) ----------
   const data = JSON.parse(readFileSync('data/edizioni.json', 'utf8'));
   const mediums = new Map();

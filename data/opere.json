@@ -26,7 +26,8 @@
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte05.html",
-     "nota": "Fonte informazioni: GiannellaChannel."
+     "nota": "Fonte informazioni: GiannellaChannel.",
+     "card": "card/murales-arte05-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -35,7 +36,8 @@
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte12.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte12.html",
+     "card": "card/murales-arte12-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -44,7 +46,8 @@
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte13.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte13.html",
+     "card": "card/murales-arte13-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -53,7 +56,8 @@
      "anno": 1992,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte14.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte14.html",
+     "card": "card/murales-arte14-wayback-1995.webp"
     },
     {
      "titolo": "Fantoccio in divisa",
@@ -62,7 +66,8 @@
      "anno": 1992,
      "fonte": "Internet Archive",
      "credito": "Immagine rigenerata da Gemini su un file da Internet Archive",
-     "nota": "Autore ignoto, opera oggi perduta. Immagine rigenerata da Gemini su un file da Internet Archive."
+     "nota": "Autore ignoto, opera oggi perduta. Immagine rigenerata da Gemini su un file da Internet Archive.",
+     "card": "card/fantoccio_in_divisa.webp"
     },
     {
      "titolo": "Fantoccio in divisa",
@@ -72,7 +77,8 @@
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
      "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte18.html",
-     "nota": "Autore ignoto, opera oggi perduta. Versione non IA."
+     "nota": "Autore ignoto, opera oggi perduta. Versione non IA.",
+     "card": "card/murales-arte18-wayback-1995.webp"
     },
     {
      "titolo": "Cardano San Giorgio e il Drago",
@@ -108,21 +114,24 @@
      "titolo": "Il Drago Burocratico",
      "didascalia": "Il Drago Burocratico - ceramica di Giorgio Crippa",
      "file": "opere/drago-burocratico-ceramica-giorgio-crippa.png",
-     "anno": 1995
+     "anno": 1995,
+     "card": "card/drago-burocratico-ceramica-giorgio-crippa.webp"
     },
     {
      "titolo": "La storia dell'agricoltura",
      "didascalia": "La storia dell'agricoltura - formella in ceramica di Giorgio Crippa",
      "file": "opere/crippa-trattore-straightened.png",
      "credito": "Foto dell'archivio, 2026",
-     "anno": 1995
+     "anno": 1995,
+     "card": "card/crippa-trattore-straightened.webp"
     },
     {
      "titolo": "La cementificazione della Lombardia",
      "didascalia": "La cementificazione della Lombardia - formella in ceramica di Giorgio Crippa",
      "file": "opere/crippa-logistica-straightened.png",
      "credito": "Foto dell'archivio, 2026",
-     "anno": 1995
+     "anno": 1995,
+     "card": "card/crippa-logistica-straightened.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -132,7 +141,8 @@
      "annoDubbio": true,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte06.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte06.html",
+     "card": "card/murales-arte06-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -142,7 +152,8 @@
      "annoDubbio": true,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte09.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte09.html",
+     "card": "card/murales-arte09-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -152,7 +163,8 @@
      "annoDubbio": true,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte10.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte10.html",
+     "card": "card/murales-arte10-wayback-1995.webp"
     },
     {
      "titolo": "Titolo ignoto",
@@ -161,7 +173,8 @@
      "anno": 1995,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte16.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte16.html",
+     "card": "card/murales-arte16-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -171,7 +184,8 @@
      "annoDubbio": true,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte17.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte17.html",
+     "card": "card/murales-arte17-wayback-1995.webp"
     },
     {
      "titolo": "Murale, titolo e autore ignoto",
@@ -181,7 +195,8 @@
      "annoDubbio": true,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte19.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte19.html",
+     "card": "card/murales-arte19-wayback-1995.webp"
     },
     {
      "titolo": "Elio Bozzola - In principio fu il Caos",
@@ -209,7 +224,8 @@
      "h": 346,
      "credito": "Foto dell'archivio, 2026",
      "nota": "Autore e titolo del murale non sono documentati: la foto arriva da una segnalazione, non da una scheda. Non è nella galleria del Comune.",
-     "anno": 1995
+     "anno": 1995,
+     "card": "card/murales-timbro-omini-originale.webp"
     },
     {
      "titolo": "Lo stesso muro, ricostruzione cromatica con AI",
@@ -219,7 +235,8 @@
      "h": 533,
      "credito": "Elaborazione con ChatGPT, 2026",
      "nota": "I colori non sono quelli del muro: l'originale è quasi monocromo su ocra. Serve solo a leggere le figure, non a documentare l'opera.",
-     "anno": 1995
+     "anno": 1995,
+     "card": "card/murales-timbro-omini-ricostruzione-chatgpt.webp"
     },
     {
      "titolo": "Libero Greco - I benestanti",
@@ -252,7 +269,8 @@
      "file": "opere/burattini-burocratici-originale.png",
      "anno": 1996,
      "credito": "Foto: Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff.",
-     "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff."
+     "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff.",
+     "card": "card/burattini-burocratici-originale.webp"
     },
     {
      "titolo": "I Burattini Burocratici - ricostruzione ChatGPT",
@@ -261,14 +279,16 @@
      "anno": 1996,
      "credito": "Elaborazione con ChatGPT, 2026",
      "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff.",
-     "nota": "I colori non sono quelli del muro: l'elaborazione è generata con ChatGPT. Serve solo a leggere le figure, non a documentare l'opera."
+     "nota": "I colori non sono quelli del muro: l'elaborazione è generata con ChatGPT. Serve solo a leggere le figure, non a documentare l'opera.",
+     "card": "card/burattini-burocratici-ricostruzione-chatgpt.webp"
     },
     {
      "titolo": "Il drago trafitto dalla lancia di San Giorgio",
      "didascalia": "Mosaico di Vittorio Tonon, 1996 - ricostruzione tramite ChatGPT",
      "file": "opere/drago-mosaico-in-volo.png",
      "anno": 1996,
-     "credito": "Elaborazione con ChatGPT, 2026"
+     "credito": "Elaborazione con ChatGPT, 2026",
+     "card": "card/drago-mosaico-in-volo.webp"
     },
     {
      "titolo": "La gente fa un falò con le carte",
@@ -278,7 +298,8 @@
      "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff. (Facebook)",
      "credito": "Foto: Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff. (Facebook)",
      "nota": "Autore: Antonio Ferrara. Vincitore ex aequo edizione 1996. Immagine ricostruita con ChatGPT.",
-     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000"
+     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000",
+     "card": "card/il-falo-della-burocrazia.webp"
     },
     {
      "titolo": "La gente suona e festeggia la morte della burocrazia",
@@ -288,7 +309,8 @@
      "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff. (Facebook)",
      "credito": "Foto: Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff. (Facebook)",
      "nota": "Autore: Massimo Gemelli (novarese). Vincitore ex aequo edizione 1996. Immagine raddrizzata con ChatGPT.",
-     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000"
+     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000",
+     "card": "card/buioPerLaFineDellaBurocrazia.webp"
     },
     {
      "titolo": "La gente suona e festeggia la morte della burocrazia",
@@ -298,7 +320,8 @@
      "fonte": "Gravellona Lomellina Paese d'Arte, Natura e Fantasia - Pagina Uff. (Facebook)",
      "credito": "Elaborazione con ChatGPT, 2026",
      "nota": "Autore: Massimo Gemelli (novarese). Vincitore ex aequo edizione 1996. I colori non sono quelli del muro: l'immagine è restaurata con ChatGPT e serve a leggere le figure, non a documentare l'opera.",
-     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000"
+     "link": "https://www.facebook.com/photo/?fbid=883128891755272&set=pb.100063560470620.-2207520000",
+     "card": "card/buioPerLaFineDellaBurocrazia-ricostruzione-chatgpt.webp"
     },
     {
      "titolo": "Le mani nelle tasche",
@@ -308,7 +331,8 @@
      "h": 212,
      "anno": 1996,
      "credito": "Immagine fornita all'archivio, 2026",
-     "nota": "Titolo noto; autore e descrizione non documentati."
+     "nota": "Titolo noto; autore e descrizione non documentati.",
+     "card": "card/mani-nelle-tasche.webp"
     },
     {
      "titolo": "Le mani nelle tasche - reinterpretazione Gemini",
@@ -318,20 +342,22 @@
      "h": 512,
      "anno": 1996,
      "credito": "Elaborazione con Gemini, 2026",
-     "nota": "Interpretazione generata con Gemini a partire dall'immagine del 1996: non documenta l'opera originale."
+     "nota": "Interpretazione generata con Gemini a partire dall'immagine del 1996: non documenta l'opera originale.",
+     "card": "card/mani-nelle-tasche-ricostruzione-gemini.webp"
     },
-     {
-      "titolo": "Bambino con Cappello",
-      "didascalia": "Murale di Ale Puro, 2017",
-      "file": "opere/murale-bambino-con-cappello-ale-puro-2017.png",
-      "anno": 2017,
-      "fonte": "Pagina Facebook di Osteria la Romana",
-      "credito": "Immagine dalla pagina Facebook Osteria la Romana",
-      "nota": "Segnalazione: pagina Facebook Osteria la Romana."
-     },
-     {
-      "titolo": "Frazione Barbavara",
-      "didascalia": "I Murales di Gravellona Lomellina - Frazione Barbavara - Scomparso",
+    {
+     "titolo": "Bambino con Cappello",
+     "didascalia": "Murale di Ale Puro, 2017",
+     "file": "opere/murale-bambino-con-cappello-ale-puro-2017.png",
+     "anno": 2017,
+     "fonte": "Pagina Facebook di Osteria la Romana",
+     "credito": "Immagine dalla pagina Facebook Osteria la Romana",
+     "nota": "Segnalazione: pagina Facebook Osteria la Romana.",
+     "card": "card/murale-bambino-con-cappello-ale-puro-2017.webp"
+    },
+    {
+     "titolo": "Frazione Barbavara",
+     "didascalia": "I Murales di Gravellona Lomellina - Frazione Barbavara - Scomparso",
      "img": "https://www.comune.gravellonalomellina.pv.it/it-it/immagine/img-7248--26-1224-0-0-23fbd9e472601e78d57a758bdf9f1999"
     },
     {
@@ -488,7 +514,8 @@
      "file": "opere/arredo-arte31-wayback-1995.jpg",
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina); riferimento: Comune di Gravellona Lomellina",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte31.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte31.html",
+     "card": "card/arredo-arte31-wayback-1995.webp"
     },
     {
      "titolo": "Cabina enel",
@@ -542,7 +569,8 @@
      "anno": 2000,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte26.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte26.html",
+     "card": "card/arredo-arte26-wayback-1995.webp"
     },
     {
      "titolo": "Vecchi oggetti come arredo: macchina agricola",
@@ -551,7 +579,8 @@
      "anno": 2000,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte28.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte28.html",
+     "card": "card/arredo-arte28-wayback-1995.webp"
     },
     {
      "titolo": "Zanzarone",
@@ -622,7 +651,8 @@
      "anno": 2003,
      "fonte": "Wayback Machine - sito del Comune di Gravellona Lomellina",
      "credito": "Immagine ricostruita da frammenti archiviati su Wayback Machine (sito del Comune di Gravellona Lomellina)",
-     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte08.html"
+     "link": "https://web.archive.org/web/20081005103918/http://www.comune.gravellona-lomellina.pv.it/arte/arte08.html",
+     "card": "card/arredo-arte08-wayback-1995.webp"
     },
     {
      "titolo": "Fontana rana",
@@ -663,7 +693,8 @@
      "anno": 2007,
      "credito": "Foto: GravellonArtistica",
      "fonte": "GravellonArtistica",
-     "link": "https://www.gravellonartistica.com/piazza"
+     "link": "https://www.gravellonartistica.com/piazza",
+     "card": "card/grande-uva-facciata.webp"
     },
     {
      "titolo": "Totem di palude",
@@ -704,14 +735,16 @@
      "anno": 2011,
      "credito": "Foto: GravellonArtistica",
      "fonte": "GravellonArtistica",
-     "link": "https://www.gravellonartistica.com/frazione-barbavara"
+     "link": "https://www.gravellonartistica.com/frazione-barbavara",
+     "card": "card/lavatoio-palcoscenico-barbavara.webp"
     },
     {
      "titolo": "Muro dietro l'oratorio (mongolfiera)",
      "didascalia": "Muro dietro l'oratorio, con scene di paese. Opera di Libero Greco, 2011",
      "file": "opere/muro-oratorio-mongolfiera.jpg",
      "anno": 2011,
-     "annoDubbio": true
+     "annoDubbio": true,
+     "card": "card/muro-oratorio-mongolfiera.webp"
     },
     {
      "titolo": "Pescione",
