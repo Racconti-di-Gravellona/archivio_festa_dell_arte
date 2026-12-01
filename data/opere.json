@@ -13,10 +13,10 @@
     {
      "titolo": "Targa dei murales di Barbavara",
      "didascalia": "Targa ricordo dei primi murales, opera degli artisti di Arte Nord, dal 1992",
-     "img": "https://static.wixstatic.com/media/e8d208_9aa7583b4bba417aa325cc809de22b8e~mv2.jpg/v1/fill/w_333,h_249,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/barbavara018.jpg",
+     "file": "opere/targa-murales-barbavara.png",
      "anno": 1992,
-     "credito": "Foto: GravellonArtistica",
-     "fonte": "GravellonArtistica"
+     "credito": "Foto dell'archivio, 2026",
+     "card": "card/targa-murales-barbavara.webp"
     },
     {
      "titolo": "Titolo ignoto",
